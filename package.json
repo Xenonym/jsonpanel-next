@@ -71,7 +71,7 @@
     "jest-environment-jsdom": "29.7.0",
     "postcss-preset-env": "11.6.3",
     "prettier": "3.10.2",
-    "rollup": "4.70.0",
+    "rollup": "4.70.2",
     "rollup-plugin-postcss": "4.0.2",
     "sass": "1.108.2",
     "xo": "0.58.0"
